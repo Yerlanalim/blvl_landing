@@ -1,0 +1,15 @@
+:root {
+  --color-surface: #f7f7f8;
+  --color-card: #ffffff;
+  --color-text: #111213;
+  --color-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-accent: #2563eb;
+  --color-premium: #7c3aed;
+  --color-success: #10b981;
+  --color-warm: #f59e0b;
+  --shadow-soft: 0 10px 30px rgba(16, 24, 40, 0.08);
+  --shadow-card: 0 6px 18px rgba(16, 24, 40, 0.08);
+  --radius-card: 18px;
+  --radius-pill: 999px;
+}
